@@ -7,3 +7,5 @@ First of all you to [Releases page](https://github.com/labadze/annotation_tool/r
 * Enjoy
 
 For advanced users - please view setup file to do things manually.
+
+Video instruction for MS Windows users [https://youtu.be/OnY8xqx-BmU](https://youtu.be/OnY8xqx-BmU)
